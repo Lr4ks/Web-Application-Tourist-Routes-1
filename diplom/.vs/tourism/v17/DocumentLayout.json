@@ -1,0 +1,384 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD40E901-266B-48E4-A09E-6EDFC512FCB3}|diplom.client\\diplom.client.esproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.client\\src\\geocode-map.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FD40E901-266B-48E4-A09E-6EDFC512FCB3}|diplom.client\\diplom.client.esproj|solutionrelative:diplom.client\\src\\geocode-map.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\services\\trailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\services\\trailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\controllers\\pointcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\controllers\\pointcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\services\\optimizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\services\\optimizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\services\\routecalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\services\\routecalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\models\\trail_point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\models\\trail_point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\models\\trail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\models\\trail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\models\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\models\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\models\\edge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\models\\edge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\algorithms\\topsis\\topsis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\algorithms\\topsis\\topsis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\algorithms\\addition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\algorithms\\addition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\algorithms\\aco\\antcolonyoptimizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\algorithms\\aco\\antcolonyoptimizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\repositories\\iweightrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\repositories\\iweightrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\dto\\pointdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\dto\\pointdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\dto\\routecalculatorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\dto\\routecalculatorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\dto\\traildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\dto\\traildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.server\\dto\\routecalculatorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB8C7F5-5483-4220-B432-FA4EF3162DC6}|diplom.Server\\diplom.Server.csproj|solutionrelative:diplom.server\\dto\\routecalculatorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD40E901-266B-48E4-A09E-6EDFC512FCB3}|diplom.client\\diplom.client.esproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.client\\src\\authbutton.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FD40E901-266B-48E4-A09E-6EDFC512FCB3}|diplom.client\\diplom.client.esproj|solutionrelative:diplom.client\\src\\authbutton.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD40E901-266B-48E4-A09E-6EDFC512FCB3}|diplom.client\\diplom.client.esproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\diplom\\diplom.client\\diplom.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FD40E901-266B-48E4-A09E-6EDFC512FCB3}|diplom.client\\diplom.client.esproj|solutionrelative:diplom.client\\diplom.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1220,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PointController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Controllers\\PointController.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Controllers\\PointController.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Controllers\\PointController.cs",
+              "RelativeToolTip": "diplom.Server\\Controllers\\PointController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAzwCUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:56:50.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrailService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Services\\TrailService.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Services\\TrailService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Services\\TrailService.cs",
+              "RelativeToolTip": "diplom.Server\\Services\\TrailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:35:25.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RouteCalculatorService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Services\\RouteCalculatorService.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Services\\RouteCalculatorService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Services\\RouteCalculatorService.cs",
+              "RelativeToolTip": "diplom.Server\\Services\\RouteCalculatorService.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAiwC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:36:20.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OptimizationService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Services\\OptimizationService.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Services\\OptimizationService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Services\\OptimizationService.cs",
+              "RelativeToolTip": "diplom.Server\\Services\\OptimizationService.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAAFoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T18:21:43.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Geocode-map.jsx",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.client\\src\\Geocode-map.jsx",
+              "RelativeDocumentMoniker": "diplom.client\\src\\Geocode-map.jsx",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.client\\src\\Geocode-map.jsx",
+              "RelativeToolTip": "diplom.client\\src\\Geocode-map.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-06-01T10:17:39.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\User.cs",
+              "RelativeToolTip": "diplom.Server\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:31:10.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Trail.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Trail.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Models\\Trail.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Trail.cs",
+              "RelativeToolTip": "diplom.Server\\Models\\Trail.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:30:48.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Point.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Models\\Point.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Point.cs",
+              "RelativeToolTip": "diplom.Server\\Models\\Point.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:30:41.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edge.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Edge.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Models\\Edge.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Edge.cs",
+              "RelativeToolTip": "diplom.Server\\Models\\Edge.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:30:33.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AntColonyOptimizer.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Algorithms\\ACO\\AntColonyOptimizer.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Algorithms\\ACO\\AntColonyOptimizer.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Algorithms\\ACO\\AntColonyOptimizer.cs",
+              "RelativeToolTip": "diplom.Server\\Algorithms\\ACO\\AntColonyOptimizer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:12:50.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Addition.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Algorithms\\Addition.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Algorithms\\Addition.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Algorithms\\Addition.cs",
+              "RelativeToolTip": "diplom.Server\\Algorithms\\Addition.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwBcAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:01:06.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Topsis.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Algorithms\\TOPSIS\\Topsis.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Algorithms\\TOPSIS\\Topsis.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Algorithms\\TOPSIS\\Topsis.cs",
+              "RelativeToolTip": "diplom.Server\\Algorithms\\TOPSIS\\Topsis.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T18:56:05.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Trail_point.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Trail_point.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Models\\Trail_point.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Models\\Trail_point.cs",
+              "RelativeToolTip": "diplom.Server\\Models\\Trail_point.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:39:58.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IWeightRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Repositories\\IWeightRepository.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\Repositories\\IWeightRepository.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\Repositories\\IWeightRepository.cs",
+              "RelativeToolTip": "diplom.Server\\Repositories\\IWeightRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:16:42.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PointDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\PointDto.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\DTO\\PointDto.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\PointDto.cs",
+              "RelativeToolTip": "diplom.Server\\DTO\\PointDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T18:12:47.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RouteCalculatorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\RouteCalculatorResponse.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\DTO\\RouteCalculatorResponse.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\RouteCalculatorResponse.cs",
+              "RelativeToolTip": "diplom.Server\\DTO\\RouteCalculatorResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T17:01:07.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TrailDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\TrailDto.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\DTO\\TrailDto.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\TrailDto.cs",
+              "RelativeToolTip": "diplom.Server\\DTO\\TrailDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:38:53.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RouteCalculatorRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\RouteCalculatorRequest.cs",
+              "RelativeDocumentMoniker": "diplom.Server\\DTO\\RouteCalculatorRequest.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.Server\\DTO\\RouteCalculatorRequest.cs",
+              "RelativeToolTip": "diplom.Server\\DTO\\RouteCalculatorRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:35:24.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthButton.jsx",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.client\\src\\AuthButton.jsx",
+              "RelativeDocumentMoniker": "diplom.client\\src\\AuthButton.jsx",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.client\\src\\AuthButton.jsx",
+              "RelativeToolTip": "diplom.client\\src\\AuthButton.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-06-01T14:54:46.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "diplom.client",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.client\\diplom.client.esproj",
+              "RelativeDocumentMoniker": "diplom.client\\diplom.client.esproj",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\diplom\\diplom.client\\diplom.client.esproj",
+              "RelativeToolTip": "diplom.client\\diplom.client.esproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-01T10:32:57.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
